@@ -1,0 +1,2 @@
+# gbgo
+base go
